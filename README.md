@@ -163,13 +163,14 @@ If you use this work, please cite:
   title   = {Impact of Feature Preprocessing on Classical Machine Learning Models for Phishing URL Detection},
   author  = {Kaban, Baris and Yildirim, Goktug and Arslan, Mert},
   year    = {2026},
-  note    = {Vrije Universiteit Amsterdam}
+  note    = {Preprint},
+  url     = {https://www.preprints.org/manuscript/202606.1345}
 }
 ```
 
 ## License
 
-This project is licensed under the MIT License.
+The code is licensed under the MIT License. The paper is covered by the licence shown on its Preprints.org page.
 
 ---
 
